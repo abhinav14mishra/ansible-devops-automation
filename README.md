@@ -105,7 +105,7 @@ A hands-on 100-project Ansible automation journey, progressing from fundamentals
 | 97 | `097_production_configuration_management` | Production Configuration Management | ✅ |
 | 98 | `098_enterprise_server_provisioning_toolkit` | Enterprise Server Provisioning Toolkit | ✅ |
 | 99 | `099_production_incident_response_automation` | Production Incident Response Automation | ✅ |
-| 100 | `100_production_disaster_recovery_automation` | Production Disaster Recovery Automation | ⏳ |
+| 100 | `100_production_disaster_recovery_automation` | Production Disaster Recovery Automation | ✅ |
 
 ## Repository Structure
 
